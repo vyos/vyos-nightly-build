@@ -1,9 +1,20 @@
 ## vyos-1x
-- T9686: openvpn: keep the site-to-site timeout at 60 seconds
-   - PR: vyos/vyos-1x#5689
-- T9639: system-option: do not fail the boot config load when kexec fails
-   - PR: vyos/vyos-1x#5679
+- login: T9738: honour "disable" on TACACS servers
+   - PR: vyos/vyos-1x#5692
+- router-advert: T9739: fix TypeError on invalid nat64prefix length
+   - PR: vyos/vyos-1x#5693
+- event-handler: T9740: do not fail on journal entries without SYSLOG_IDENTIFIER
+   - PR: vyos/vyos-1x#5694
+- snmp: T9737: fix IPv6 trap-target address in snmpd.conf
+   - PR: vyos/vyos-1x#5691
+- dhcp-server: T9748: Make the server leases' raw output serializable
+   - PR: vyos/vyos-1x#5698
 
 
 ## vyos-build
-- no changes
+- github: T9652: least-privilege token permissions for trigger workflows
+   - PR: vyos/vyos-build#1370
+- smoketest: T9629: name cloud-init NICs through set-name with spaced names
+   - PR: vyos/vyos-build#1375
+
+
